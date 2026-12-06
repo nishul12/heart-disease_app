@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import joblib
 model=joblib.load('LogisticRregression_heart.pkl')
-scaler=joblib.load('scaler_heart.pkl')
+scaler=joblib.load('scaler.pkl')
 expected_columns=joblib.load('columns.pkl')
 
 st.title("Heart Disease Prediction by Nishul")
